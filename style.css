@@ -1,0 +1,321 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.container{
+    height: 100vh;
+    background-image: url('images/coffee\ back.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.container .header{
+    color:burlywood;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+    font-size: 2rem;
+    font-style: italic;
+    font-weight: bold;
+    align-items: center;
+    background-color: brown;
+    
+
+
+}
+.container .header .logo{
+    font-size: 44px;
+    font-family: sans-serif;
+}
+.container .header .list{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    font-size: 30px;
+}
+.container .header .list li:hover{
+    border-bottom: 2px solid white;
+}
+.container .header .menu-barse{
+    display: none;
+}
+.container .header .btn1{
+    padding: 10px 50px;
+    border: none;
+    border-radius: 10px;
+}
+.container .header .btn1:hover{
+    background-color: burlywood;
+    color: white;
+}
+.container .header .btn2{
+    padding: 10px 50px;
+    border: none;
+    border-radius: 10px;
+}
+.container .header .btn2:hover{
+    background-color: burlywood;
+    color: white;
+}
+
+.container .hero{
+    color:brown;
+    padding: 21%;
+
+}
+
+.container .hero .text{
+    font-size: 3rem;
+   
+}
+.container .hero .btn3{
+    padding: 15px 70px;
+    border: none;
+    border-radius: 10px;
+}
+.container .hero .btn3:hover{
+    background-color: brown;
+    color: white;
+}
+.container .hero .h{
+    font-size: 1rem;
+    color: white;
+}
+/* icons */
+.icons{
+    display: flex;
+    justify-content: space-around;
+    font-size: 4rem;
+    margin-top: 10px;
+    background-color: burlywood;
+    color: brown;
+}
+
+
+.product .product-flex{
+    display: grid;
+    grid-template-columns: repeat(4,auto);
+    gap: 2rem;
+    background-color: burlywood;
+    justify-content: center;
+}
+h2{
+    background-color: brown;
+    color: white;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    font-size: 3rem;
+    
+
+}
+
+.product .product-flex .product-list{
+    background-color:gray;
+    width: 220px;
+    height: 340px;
+    padding: 10px;
+    border-radius: 16px;
+}
+.product .product-flex .product-list{
+    font-size: 26px;
+    color: brown;
+    font-weight: bold;
+}
+.product .product-flex .product-list .price .pra{
+ font-size: 24px;
+ 
+    
+}
+    
+.product .product-flex .product-list .price{
+     
+    display: flex;
+    justify-content: space-between;
+    
+
+}
+.product .product-flex .product-list .price .btn4{
+     padding: 8px 8px;
+    border: none;
+    border-radius: 10px;
+    color:white;
+    background: black;
+   
+ 
+}
+.product .product-flex .product-list .price .btn4:hover{
+background-color:burlywood;
+border: none;
+border-radius: 10px;
+padding: 10px 10px;
+}
+
+
+.product .product-flex .product-list .img{
+    width: 200px;
+    height: 250px;
+    border-radius: 16px;
+}
+
+/* explore */
+.explore{
+    height: 400px;
+    background-image: url(images/00.jpg);
+    background-size: cover;
+    background-position: center;
+    margin-top: 10px;
+    text-align: center;
+}
+.explore p{
+    font-size: 5rem;
+    font-weight: bolder;
+}
+.explore .btn5{
+     padding: 15px 70px;
+    border: none;
+    border-radius: 10px;
+}
+.explore .btn5:hover{
+    background-color:brown;
+    color: white;
+}
+
+/* testimonials */
+.testmonials{
+    text-align: center;
+    background-color:rgb(209, 7, 34);
+}
+.testmonials .TESTT-T{
+display: flex;
+justify-content: space-evenly;
+}
+
+.testmonials .test-list{
+    width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: gray;
+    font-weight: bold;
+    color:white;
+    text-align: center;
+}
+
+.testmonials .test-list .test-image{
+    display: block;
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    margin: 0 auto;
+
+
+}
+/* join */
+.join{
+    text-align: center;
+    background-color: burlywood;
+    margin-top: 1rem;
+}
+
+.join .join-parent {
+    position: relative;
+    margin-top: 1rem;
+}
+.join .join-parent .join-image{
+    width: 700px;
+    height: 700px;
+    border-radius: 100%;
+}
+.join .join-parent .join-image1{
+    width: 500px;
+    height: 500px;
+    border-radius: 100%;
+    position: absolute;
+    left: 100px;
+
+}
+/* footer */
+.footer{
+    background-color: rgb(186, 115, 115);
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+.footer h1{
+    color: white;
+}
+.footer .footer-list{
+    list-style: none;
+    color: white;
+    margin: 1rem;
+}
+.footer .footer-list li{
+    margin: 6px;
+}
+.footer .footer-media{
+    font-size: 3rem;
+    color: blue;
+}
+
+/* media query */
+@media (max-width: 480px){
+    .container .header .list{
+         display: none;
+}
+.container .header .btn1{
+    display: none;
+}
+.container .header .btn2{
+    display: none;
+}
+.header .header{
+    display: flex;
+    justify-content: center;
+}
+.container .header .menu-barse{
+    display: block;
+    font-size: 2rem;
+}
+.product .product-flex{
+    display: grid;
+    grid-template-columns: repeat(1,auto);
+}
+.product .product-flex .product-list{
+width: 350px;
+height: 350px;
+padding: 1rem;
+}
+.product .product-flex .product-list .img{
+width: 320px;
+height: 260px;
+}
+.testmonials .TESTT-T{
+    display: flex;
+    flex-direction:column ;
+}
+.testmonials .test-list{
+    margin-top: 1rem;
+    margin: 0px auto;
+    width: 350px;
+}
+.join .join-parent .join-image-1{
+    width: 150px;
+    height: 150px;
+    left: 16px;
+    top: 200px;
+}
+.join .join-parent .join-image{
+    width: 250px;
+    height: 250px;
+}
+.footer{
+    display: flex;
+    flex-direction: column;
+}
+.footer .footer-list{
+    margin-bottom: 1rem;
+}
+}
